@@ -1,0 +1,21 @@
+#Installation
+
+##Library Installation
+
+1. [boost](http://www.boost.org/)
+  * Tested with version [1.58.0](http://www.boost.org/doc/libs/1_58_0/).
+  * Installation instructions found [here](http://www.boost.org/doc/libs/1_58_0/more/getting_started/unix-variants.html).
+2. [ROOT](https://root.cern.ch/)
+  * Tested with version [5.34.36](https://root.cern.ch/content/release-53436).
+  * Instructions to build from source found [here](https://root.cern.ch/installing-root-source).
+  * Note that root has many [prerequisites](https://root.cern.ch/build-prerequisites) if building form source.
+
+## Building from source
+Tested with [gcc 5.3.0](https://gcc.gnu.org/gcc-5/).
+Currently there is no automated way on this Git to build from source (i.e. CMake).  Currently I use [Eclipse](https://eclipse.org/)'s build system.
+
+Be sure to include the following flags when building with g++:
+
+    -std=gnu++11 -fext-numeric-literals
+
+And have the include paths for both ROOT and boost set as well as the library path for ROOT.
