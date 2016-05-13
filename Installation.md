@@ -1,5 +1,3 @@
-#Installation
-
 ##Library Installation
 
 1. [boost](http://www.boost.org/)
