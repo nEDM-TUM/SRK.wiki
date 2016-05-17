@@ -1,1 +1,0 @@
-The result of `trackSpins` or `trackSpinsDeltaOmega` are root result file(s). They are written to the default results directory (set by `setDefaultResultsDir`) + runID + ".root".  However the command `setResultsDirectory` will directly set the file path when called.
