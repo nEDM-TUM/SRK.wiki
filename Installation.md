@@ -1,4 +1,4 @@
-##Library Installation
+##Prerequisite Libraries
 
 1. [boost](http://www.boost.org/)
   * Tested with version [1.58.0](http://www.boost.org/doc/libs/1_58_0/).
@@ -9,8 +9,9 @@
   * Note that root has many [prerequisites](https://root.cern.ch/build-prerequisites) if building form source.
 
 ## Building from source
-Tested with [gcc 5.3.0](https://gcc.gnu.org/gcc-5/).
-Currently there is no automated way on this Git to build from source (i.e. CMake).  Currently I use [Eclipse](https://eclipse.org/)'s build system.
+Tested with [gcc 5.3.0](https://gcc.gnu.org/gcc-5/).  C++11 features are in small quantities.
+
+Currently there is no automated way to build from source (i.e. CMake).  Matt uses the [Eclipse](https://eclipse.org/) IDE's build system and can help you get that set up.
 
 Be sure to include the following flags when building with g++:
 
