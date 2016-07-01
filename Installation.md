@@ -9,9 +9,15 @@
   * Note that root has many [prerequisites](https://root.cern.ch/build-prerequisites) if building form source.
 
 ## Building from source
-Tested with [gcc 5.3.0](https://gcc.gnu.org/gcc-5/).  C++11 features are in small quantities.
+Presumes Linux.  Tested with [gcc 5.3.0](https://gcc.gnu.org/gcc-5/).  C++11 is used, so ensure your compiler is compatiable.
 
-Currently there is no automated way to build from source (i.e. CMake).  Matt uses the [Eclipse](https://eclipse.org/) IDE's build system and can help you get that set up.
+To make it with [CMake](https://cmake.org/):
+1. Clone the repository to a directory (say $SRKDIR)
+2. Create a new directory to serve as your build directory and make it your current directory
+3. Run the command `cmake $SRKDIR`
+4. Run the command `make -jN` where N is the number of cores you wish to use.
+    
+Matt uses the [Eclipse](https://eclipse.org/) IDE's build system and can help you get that set up.
 
 Be sure to include the following flags when building with g++:
 
