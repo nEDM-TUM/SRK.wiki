@@ -12,6 +12,7 @@
 Presumes Linux.  Tested with [gcc 5.3.0](https://gcc.gnu.org/gcc-5/).  C++11 is used, so ensure your compiler is compatiable.
 
 To make it with [CMake](https://cmake.org/):
+
 1. Clone the repository to a directory (say $SRKDIR)
 2. Create a new directory to serve as your build directory and make it your current directory
 3. Run the command `cmake $SRKDIR`
